@@ -19,7 +19,7 @@ export const GoalsCard = () => {
              style={{ boxShadow: "0 0 20px rgba(99,102,241,0.4)" }}>
           <Target className="h-5 w-5 text-white" />
         </div>
-        <h2 className="text-lg font-semibold gradient-text-alt">Today's Goal</h2>
+        <h2 className="text-lg font-semibold gradient-text-alt">Today&apos;s Goal</h2>
       </div>
 
       <div className="mb-6 space-y-2">
